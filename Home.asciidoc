@@ -1,0 +1,7 @@
+= Overview =
+
+This repository contains changes in RESTEasy to support link:https://github.com/dogtagpki/pki[Dogtag PKI]. The changes may or may not be merged upstream. For general usage please use the upstream link:https://github.com/resteasy/Resteasy[RESTEasy] instead.
+
+= Development =
+
+* link:Building-RESTEasy[Building RESTEasy]
