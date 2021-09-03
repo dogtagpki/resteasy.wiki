@@ -9,7 +9,7 @@ $ dnf install maven
 ```
 $ git clone https://github.com/dogtagpki/Resteasy.git
 $ cd Resteasy
-$ git checkout -b 3.0.26 3.0.26.Final
+$ git checkout 3.0.26.pki
 ```
 
 = Creating Eclipse Project =
