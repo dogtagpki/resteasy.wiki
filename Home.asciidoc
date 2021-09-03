@@ -4,4 +4,5 @@ This repository contains changes in RESTEasy to support link:https://github.com/
 
 = Documentation =
 
+* link:https://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/[User Guide]
 * link:Development-Guide[Development Guide]
