@@ -1,7 +1,7 @@
 = Prerequisites =
 
 ```
-$ dnf install maven
+$ dnf install -y maven
 ```
 
 = Getting RESTEasy Source =
@@ -9,7 +9,7 @@ $ dnf install maven
 ```
 $ git clone https://github.com/dogtagpki/Resteasy.git
 $ cd Resteasy
-$ git checkout 3.0.26.pki
+$ git checkout 3.0.26-pki
 ```
 
 = Creating Eclipse Project =
@@ -23,9 +23,3 @@ $ mvn eclipse:eclipse
 ```
 $ mvn compile
 ```
-
-= See Also =
-
-* link:https://www.dogtagpki.org/wiki/REST[REST]
-* link:https://www.dogtagpki.org/wiki/RESTEasy[RESTEasy]
-* link:https://github.com/resteasy/Resteasy[RESTEasy Source Repository]
