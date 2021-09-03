@@ -1,10 +1,10 @@
 = Overview =
 
-This repository contains changes in RESTEasy to support link:https://github.com/dogtagpki/pki[Dogtag PKI]. The changes may or may not be merged upstream. For general usage please use the upstream link:https://github.com/resteasy/Resteasy[RESTEasy] instead.
+This repository contains changes to RESTEasy to support link:https://github.com/dogtagpki/pki[Dogtag PKI]. The changes may or may not be merged upstream. For general usage please use the upstream link:https://github.com/resteasy/Resteasy[RESTEasy] instead.
 
 PKI-specific changes are stored in the following branches:
 
-* link:https://github.com/dogtagpki/Resteasy/tree/3.0.26-pki[3.0.26-pki]
+* link:https://github.com/dogtagpki/Resteasy/tree/3.0.26-pki[3.0.26-pki] (based on link:https://github.com/resteasy/Resteasy/tree/3.0.26.Final[3.0.26.Final])
 
 = Documentation =
 
