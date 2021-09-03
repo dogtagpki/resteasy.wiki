@@ -1,2 +1,3 @@
 * link:Building-RESTEasy[Building RESTEasy]
 * link:https://www.dogtagpki.org/wiki/Getting_RESTeasy_into_fedora[Getting RESTEasy into Fedora]
+* link:https://github.com/dogtagpki/pki/wiki/Fedora-Packaging-Guide[Fedora Packaging Guide]
