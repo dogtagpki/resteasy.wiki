@@ -1,0 +1,1 @@
+* link:https://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/[RESTEasy 3.0.24 User Guide]
