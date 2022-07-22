@@ -8,5 +8,5 @@ PKI-specific changes are stored in the following branches:
 
 = Documentation =
 
-* link:https://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/[User Guide]
+* link:User-Guide[User Guide]
 * link:Development-Guide[Development Guide]
