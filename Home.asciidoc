@@ -6,6 +6,24 @@ PKI-specific changes are stored in the following branches:
 
 * link:https://github.com/dogtagpki/resteasy/tree/3.0.26-pki[3.0.26-pki] (based on link:https://github.com/resteasy/resteasy/tree/3.0.26.Final[3.0.26.Final])
 
+= Availability =
+
+|===
+| Platform | RESTEasy
+
+| Fedora 28
+| link:https://koji.fedoraproject.org/koji/packageinfo?packageID=13615[RESTEasy 3.0]
+
+| Fedora 27
+| link:https://koji.fedoraproject.org/koji/packageinfo?packageID=13615[RESTEasy 3.0]
+
+| RHEL 7.3
+| RESTEasy 3.0
+
+| Debian
+| link:https://packages.debian.org/sid/libresteasy-java[RESTEasy 3.1]
+|===
+
 = Documentation =
 
 * link:User-Guide[User Guide]
